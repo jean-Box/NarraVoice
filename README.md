@@ -10,6 +10,7 @@ générer de la voix en local via piper1-gpl.
 - Pas de base de données requise
 
 ## Arborescence (monorepo backend + frontend)
+```markdown
 - projet/
   ├── backend/
   │   ├── src/...
@@ -30,7 +31,7 @@ générer de la voix en local via piper1-gpl.
   ├── setup-piper.sh
   ├── download-models.sh
   └── ...
-
+```
 
 
 
