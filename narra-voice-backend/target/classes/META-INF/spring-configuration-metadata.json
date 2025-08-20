@@ -1,0 +1,35 @@
+{
+  "groups": [
+    {
+      "name": "tts.piper",
+      "type": "fr.lafossas.tts.narravoicebackend.config.PiperProperties",
+      "sourceType": "fr.lafossas.tts.narravoicebackend.config.PiperProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "tts.piper.bin",
+      "type": "java.nio.file.Path",
+      "sourceType": "fr.lafossas.tts.narravoicebackend.config.PiperProperties"
+    },
+    {
+      "name": "tts.piper.default-args",
+      "type": "java.lang.String",
+      "sourceType": "fr.lafossas.tts.narravoicebackend.config.PiperProperties"
+    },
+    {
+      "name": "tts.piper.models-dir",
+      "type": "java.nio.file.Path",
+      "sourceType": "fr.lafossas.tts.narravoicebackend.config.PiperProperties"
+    },
+    {
+      "name": "tts.piper.output-dir",
+      "type": "java.nio.file.Path",
+      "sourceType": "fr.lafossas.tts.narravoicebackend.config.PiperProperties"
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}

@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: narra-voice-backend
+
+server:
+  port: 8080
+
+tts:
+  piper:
+    bin: "./bin/piper"           # sous Linux/Mac (ou ./bin/piper.exe sous Windows)
+    modelsDir: "./models"        # répertoire local des modèles .onnx
+    outputDir: "./output"        # où écrire les fichiers audio générés
+    defaultArgs: "--noise_scale 0.667 --noise_w 0.8" # optionnel; adapte aux besoins

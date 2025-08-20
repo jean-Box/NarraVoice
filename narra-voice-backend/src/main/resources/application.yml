@@ -1,0 +1,37 @@
+spring:
+  application:
+    name: narra-voice-backend
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
+
+tts:
+  piper:
+    bin: "./pipper/bin/piper"           # sous Linux/Mac (ou ./bin/piper.exe sous Windows)
+    modelsDir: "./pipper/models"        # répertoire local des modèles .onnx
+    outputDir: "./pipper/output"        # où écrire les fichiers audio générés
+    defaultArgs: "--noise_scale 0.667 --noise_w 0.8" # optionnel; adapte aux besoins
+    # Timeout en secondes pour les processus Piper
+    timeout: 60
+    # Nettoyer automatiquement les anciens fichiers (en heures)
+    cleanupAfterHours: 24
+
+logging:
+  level:
+    fr.lafossas.tts.narravoicebackend: DEBUG
+    org.springframework.web: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
